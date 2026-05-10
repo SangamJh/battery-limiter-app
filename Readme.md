@@ -25,4 +25,4 @@ A simple desktop application that notifies users when battery reaches a certain 
 ## Future Improvements
 - Better UI design
 - System tray integration
-- Volume control
+- Volume control"# battery-limiter-app" 
